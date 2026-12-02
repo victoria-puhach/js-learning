@@ -1,0 +1,110 @@
+<!-- Вывод JS (стр 13) -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+   <p id="message"></p> 
+   <script>
+    document.getElementById('message').innerText='Hello World'
+    window.alert('Hello World')
+    console.log ('Hello World')
+   </script>
+ </body>
+ </html>
+
+ <!-- Создаем функцию -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+ </head>
+ <body>
+  <script>
+    function square (arg) {
+      return arg*arg
+    }
+    function add (argOne,argTwo = 10){
+      return argOne + argTwo
+    }
+    function squareAdd (arg) {
+      let result =square (arg)
+      return result + add (arg)
+    }
+    console.log('8 x 8:' + square (8))
+    console.log('8+20:' + add (8,20))
+    console.log('8+10:' + add (8))
+    console.log('(8x8)+(8+10):'+ squareAdd(8))
+  </script>
+ </body>
+ </html> 
+  <!-- Узнаем тип переменной -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+</head>
+ <body>
+ <script> // не забываем писать скрипт в HTML для работы ключевых слов
+const firstName ='MIke'
+const valueiD = 3.142
+let isValid = true
+let jsObject = console
+let jsMethod = console.log
+let jsSymsbol = Symbol()
+let emptyVariable = null
+let unusedVariable
+console.log ('firstName:' + typeof firstName )
+console.log ('valueiD:' + typeof valueiD)
+console.log ('isValid:' + typeof isValid )
+console.log ('jsObject:' + typeof jsObject)
+console.log ('jsMethod:' + typeof jsMethod)
+console.log ('jsSymsbol:' + typeof jsSymsbol)
+console.log ('ememptyVariable:' + typeof emptyVariable)
+console.log ('unusedVariable:' + typeof unusedVariable)
+</script>
+ </body>
+ </html>
+ <!-- Кнопка -->
+     <button type="button" commandfor="greeting" command="show-modal">
+  Открыть диалог
+</button>
+
+<dialog id="greeting" aria-labelledby="greeting-title">
+  <h2 id="greeting-title">Привет!</h2>
+  <button type="button" commandfor="greeting" command="close">
+    Закрыть
+  </button>
+</dialog>
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+<!-- Прямая связь с элементом формы (элемент формы внутри <label>) -->
+<label>Click me <input type="text"></label>
+
+<label> Cогласен на обработку данных <input type="checkbox"></label>
+
+<!-- Связь с элементом формы через атрибут for -->
+<label for="username">Click me</label>
+<input type="text" id="username">
+
+<form action="">                          <!-- form action переносит на другую строку? -->
+  <label for="phone">Ваш телефон:</label>
+  <input type="tel" id="phone">
+
+<!-- Пример -->
+<form action="">
+   <input type="checkbox" name="check" id="check">
+  <label for="check"> Согласен на обработку данных</label>
+</form>
+</body>
+</html>
