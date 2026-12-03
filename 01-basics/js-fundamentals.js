@@ -9,6 +9,12 @@ let currentName = 'Джон';
 console.log (ourEarth, currentName );
 // Задача 3. Шаблонные строки (что выведет скрипт)
 let hisName = "Ilya";
-alert( `hello ${1}` ); // hello 1 (число)
-alert( `hello ${"hisName"}` ); // hello hisName (строка)
-alert( `hello ${hisName}` ); // hello Ilya (переменная)
+console.log( `hello ${1}` ); // hello 1 (число)
+console.log( `hello ${"hisName"}` ); // hello hisName (строка)
+console.log( `hello ${hisName}` ); // hello Ilya (переменная)
+
+// Задача 4. Постфиксная и префиксная формы
+let a = 1, b = 1;
+let c = ++a;
+let d = b++;
+console.log (c);console.log (d);
