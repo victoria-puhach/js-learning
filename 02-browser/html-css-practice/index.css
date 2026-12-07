@@ -1,0 +1,101 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+}
+h1 {
+    font-size: 64px;
+    color: rgba(32, 225, 61, 0.853);
+    margin-bottom: 50px;
+
+}
+p {
+    font-size: 24px;
+    font-weight: bold;
+    background-color: rgb(237, 241, 241);
+    border: solid red;
+    padding-bottom: 30px;
+  padding-top: 30px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+img {
+    width: 100%;
+}
+div {
+    width: 200px;
+    height: 200px;
+    margin: 50px;
+    padding: 25px 15px;
+    border: 5px solid hotpink;
+}
+.element {
+  display: inline-block;
+  width: 100px;
+  height: 100px;
+  padding: 25px;
+  border: 10px solid #b29393;
+}
+.first {
+    box-sizing: content-box;
+    background-color: blue;
+}
+.second {
+    box-sizing: border-box;
+    background-color: blueviolet;
+}
+span {
+  background-color: #2E9AFF;
+}
+div.first {
+    margin-bottom: 1.6em;
+}
+blockquote {
+  position: relative;
+  background-color: white;
+  color: #123E66;
+}
+.color {
+  background-color: blue;
+  color: black;
+}
+.title::before {
+  content: "“";
+  position: absolute;
+}
+
+.title::after {
+  content: attr(cite);
+  display: block;
+  font-style: italic;
+}
+.form-label.invalid {
+  color: pink;
+}
+
+.form-input.invalid {
+  border-color: pink;
+  background-color: #623D45;
+}
+/* 
+или 
+.invalid .form-label {
+  color: pink;
+}
+
+.invalid .form-input {
+  border-color: pink;
+  background-color: #623D45;
+}
+*/
+#id {
+    color: red; /* - селектор по идентификатору более специфичный, чем селектор по классу */
+}
+.class {
+    color: green;
+}
+ /* 
+
+ * {
+    box-sizing: border-box;
+} 
+
+    -универсальный селектор (пишем в начале файла со стилями  */
