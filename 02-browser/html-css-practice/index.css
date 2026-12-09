@@ -1,101 +1,94 @@
 body {
-    font-family: 'Times New Roman', Times, serif;
-}
-h1 {
-    font-size: 64px;
-    color: rgba(32, 225, 61, 0.853);
-    margin-bottom: 50px;
-
-}
-p {
-    font-size: 24px;
-    font-weight: bold;
-    background-color: rgb(237, 241, 241);
-    border: solid red;
-    padding-bottom: 30px;
-  padding-top: 30px;
-  padding-left: 30px;
-  padding-right: 30px;
-}
-img {
-    width: 100%;
-}
-div {
-    width: 200px;
-    height: 200px;
-    margin: 50px;
-    padding: 25px 15px;
-    border: 5px solid hotpink;
-}
-.element {
-  display: inline-block;
-  width: 100px;
-  height: 100px;
-  padding: 25px;
-  border: 10px solid #b29393;
-}
-.first {
-    box-sizing: content-box;
-    background-color: blue;
-}
-.second {
-    box-sizing: border-box;
-    background-color: blueviolet;
-}
-span {
-  background-color: #2E9AFF;
-}
-div.first {
-    margin-bottom: 1.6em;
-}
-blockquote {
-  position: relative;
-  background-color: white;
-  color: #123E66;
-}
-.color {
-  background-color: blue;
-  color: black;
-}
-.title::before {
-  content: "“";
-  position: absolute;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
-.title::after {
-  content: attr(cite);
-  display: block;
-  font-style: italic;
-}
-.form-label.invalid {
-  color: pink;
+.flex-container, .inline-flex-container {
+  gap: 10px; /* column-gap - для колонок, row-gap - для строк  gap - для всего одновременно */
+  padding: 10px;
+  background-color: rgb(196, 237, 182);
 }
 
-.form-input.invalid {
-  border-color: pink;
-  background-color: #623D45;
-}
-/* 
-или 
-.invalid .form-label {
-  color: pink;
+.flex-container {
+  display: flex;
 }
 
-.invalid .form-input {
-  border-color: pink;
-  background-color: #623D45;
+.inline-flex-container {
+  display: inline-flex;
 }
+
+.flex-element {
+background-color: rgb(226, 226, 249);
+padding: 10px;
+}
+/** 
+Значение по умолчанию
+flex-direction: row 
 */
-#id {
-    color: red; /* - селектор по идентификатору более специфичный, чем селектор по классу */
-}
-.class {
-    color: green;
-}
- /* 
 
- * {
-    box-sizing: border-box;
-} 
+.flex-row-reverse {
+  flex-direction: row-reverse;
+}
+.flex-column {
+  flex-direction: column;
+}
+.flex-column-reverse {
+  flex-direction: column-reverse;
+}
 
-    -универсальный селектор (пишем в начале файла со стилями  */
+/** 
+Значение по умолчанию
+flex-wrap: no wrap 
+*/
+
+.flex-container-1 {
+  gap: 10px;
+  padding: 10px;
+  background-color: yellowgreen;
+  display: flex;
+}
+.flex-element-1 {
+width: 100px;
+height: 100px;
+background-color: rgb(255, 223, 127);
+padding: 10px;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.flex-wrap-reserve {
+  flex-wrap: wrap-reverse;
+}
+ /* или используем flex-flow - это для нескольких свойств сразу */
+
+ .flex-container-1a {
+  flex-flow: row wrap;
+ }
+  .flex-container-1b {
+  flex-flow: row wrap-reverse;
+ }
+
+/* flex-grow: 0 - значение по умолчанию, 
+1 - элементы\элемент растягивается на все возможное пространство, 
+2 - элемент, к которому применено свойство будет стараться занять в 2 р больше пространства, чем соседний */
+
+ .flex-container-grow {
+  gap: 10px;
+  height: 400px;
+  padding: 10px;
+  background-color: bisque;
+  display: flex;
+ }
+ .flex-element-grow {
+  width: 400px;
+  height: 100px;
+  padding: 10px;
+  background-color: rgb(250, 181, 92);
+  flex-shrink: 1;
+ }
+  /* flex-shrink - наоборот от flex-grow. 1 - значение по умолчанию, 
+2 - элементы\элемент сжимается относительно остальных
+РАБОТАЕТ, ЕСЛИ ЭЛЕМЕНТАМ МАЛО МЕСТА */
+.el-shrink {
+  flex-shrink: 2;
+}
