@@ -1,94 +1,15 @@
-body {
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-.flex-container, .inline-flex-container {
-  gap: 10px; /* column-gap - для колонок, row-gap - для строк  gap - для всего одновременно */
-  padding: 10px;
-  background-color: rgb(196, 237, 182);
-}
-
 .flex-container {
+  gap: 10 px;
+  padding: 10px;
+  background-color: aqua;
   display: flex;
 }
-
-.inline-flex-container {
-  display: inline-flex;
-}
-
 .flex-element {
-background-color: rgb(226, 226, 249);
-padding: 10px;
+  width: 200px;
+  height: 200px;
+  background-color: beige;
+  flex-basis: 100px;
 }
-/** 
-Значение по умолчанию
-flex-direction: row 
-*/
-
-.flex-row-reverse {
-  flex-direction: row-reverse;
-}
-.flex-column {
+.flex-direction-column {
   flex-direction: column;
-}
-.flex-column-reverse {
-  flex-direction: column-reverse;
-}
-
-/** 
-Значение по умолчанию
-flex-wrap: no wrap 
-*/
-
-.flex-container-1 {
-  gap: 10px;
-  padding: 10px;
-  background-color: yellowgreen;
-  display: flex;
-}
-.flex-element-1 {
-width: 100px;
-height: 100px;
-background-color: rgb(255, 223, 127);
-padding: 10px;
-}
-
-.flex-wrap {
-  flex-wrap: wrap;
-}
-.flex-wrap-reserve {
-  flex-wrap: wrap-reverse;
-}
- /* или используем flex-flow - это для нескольких свойств сразу */
-
- .flex-container-1a {
-  flex-flow: row wrap;
- }
-  .flex-container-1b {
-  flex-flow: row wrap-reverse;
- }
-
-/* flex-grow: 0 - значение по умолчанию, 
-1 - элементы\элемент растягивается на все возможное пространство, 
-2 - элемент, к которому применено свойство будет стараться занять в 2 р больше пространства, чем соседний */
-
- .flex-container-grow {
-  gap: 10px;
-  height: 400px;
-  padding: 10px;
-  background-color: bisque;
-  display: flex;
- }
- .flex-element-grow {
-  width: 400px;
-  height: 100px;
-  padding: 10px;
-  background-color: rgb(250, 181, 92);
-  flex-shrink: 1;
- }
-  /* flex-shrink - наоборот от flex-grow. 1 - значение по умолчанию, 
-2 - элементы\элемент сжимается относительно остальных
-РАБОТАЕТ, ЕСЛИ ЭЛЕМЕНТАМ МАЛО МЕСТА */
-.el-shrink {
-  flex-shrink: 2;
 }
