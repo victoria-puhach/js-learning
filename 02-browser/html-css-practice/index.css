@@ -1,25 +1,36 @@
 .flex-container {
-  height: 200px; /* - если убрать, то эффекта от align-items не будет видно */ ;
-  gap: 10px;
+  height: 200px;
   padding: 10px;
   background-color: rgb(180, 246, 246);
   display: flex;
-  /**
-  значение по умолчанию:
-  align-items: stretch; -выравнивает по побочной оси
-  */
+  flex-wrap: wrap;
+  gap: 10px;
 }
 .flex-element {
-  width: 100px;
+  width: 200px;
   padding: 10px;
   background-color: rgb(248, 248, 180);
+  align-content: stretch;
 }
 .flex-start {
-  align-items: flex-start;
+  align-content: flex-start;
 }
 .flex-end {
-  align-items: end;
+  align-content: end;
 }
-.flex-center{
-  align-items: center;
+.flex-center {
+  align-content: center;
 }
+.flex-space-between {
+  align-content: space-between;
+}
+.flex-space-around {
+  align-content: space-around;
+}
+.flex-space-evenly {
+  align-content: space-evenly;
+}
+/*
+around -от краев до рядов в 2 раза меньше
+evenly - одинаковое расст от краев до рядов и между рядами
+ */
