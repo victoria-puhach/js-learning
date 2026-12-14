@@ -1,36 +1,26 @@
 .flex-container {
-  height: 200px;
+  height: 600px;
+  width: 600px;
   padding: 10px;
   background-color: rgb(180, 246, 246);
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  align-content: flex-start;
 }
 .flex-element {
   width: 200px;
+  height: 200px;
   padding: 10px;
   background-color: rgb(248, 248, 180);
-  align-content: stretch;
+  border: 2px solid
 }
-.flex-start {
-  align-content: flex-start;
+.gap-50 {
+  gap: 50px;
 }
-.flex-end {
-  align-content: end;
+.column-gap {
+  column-gap: 50px;
 }
-.flex-center {
-  align-content: center;
+
+.row-gap {
+  row-gap: 50px;
 }
-.flex-space-between {
-  align-content: space-between;
-}
-.flex-space-around {
-  align-content: space-around;
-}
-.flex-space-evenly {
-  align-content: space-evenly;
-}
-/*
-around -от краев до рядов в 2 раза меньше
-evenly - одинаковое расст от краев до рядов и между рядами
- */
